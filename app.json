@@ -43,6 +43,19 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "86c776aa-aede-47f0-882f-104b29607b4e"
+      }
+    },
+    "owner": "guithentges",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/86c776aa-aede-47f0-882f-104b29607b4e"
     }
   }
 }
